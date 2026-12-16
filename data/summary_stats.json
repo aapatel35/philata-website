@@ -1,11 +1,11 @@
 {
   "stats": {
     "total_draws_tracked": 50,
-    "latest_draw_date": "2026-12-14",
-    "avg_crs_cec": 468,
+    "latest_draw_date": "2026-12-16",
+    "avg_crs_cec": 466,
     "avg_crs_pnp": 744,
-    "total_itas_2026": 105573,
+    "total_itas_2026": 106573,
     "provinces_covered": 6
   },
-  "updated": "2026-12-16T08:12:32.163946"
+  "updated": "2026-12-16T16:45:07.727810"
 }

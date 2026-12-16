@@ -1,6 +1,13 @@
 {
   "draws": [
     {
+      "date": "2026-12-16",
+      "type": "French Language Proficiency",
+      "score": 424,
+      "itas": 3000,
+      "year": 2026
+    },
+    {
       "date": "2026-12-14",
       "type": "Skilled Military Recruits, 2026-Version 1",
       "score": 367,
@@ -342,13 +349,6 @@
       "score": 419,
       "itas": 4000,
       "year": 2026
-    },
-    {
-      "date": "2026-04-14",
-      "type": "Canadian Experience Class",
-      "score": 515,
-      "itas": 2000,
-      "year": 2026
     }
   ],
   "pool_stats": {
@@ -390,5 +390,5 @@
     }
   },
   "source": "IRCC Express Entry Rounds",
-  "updated": "2026-12-16T08:12:31.067753"
+  "updated": "2026-12-16T16:45:04.613799"
 }
