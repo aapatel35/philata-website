@@ -1,6 +1,13 @@
 {
   "draws": [
     {
+      "date": "2026-12-17",
+      "type": "Canadian Experience Class",
+      "score": 518,
+      "itas": 500,
+      "year": 2026
+    },
+    {
       "date": "2026-12-16",
       "type": "French Language Proficiency",
       "score": 424,
@@ -342,13 +349,6 @@
       "score": 795,
       "itas": 473,
       "year": 2026
-    },
-    {
-      "date": "2026-04-15",
-      "type": "French Language Proficiency",
-      "score": 419,
-      "itas": 4000,
-      "year": 2026
     }
   ],
   "pool_stats": {
@@ -390,5 +390,5 @@
     }
   },
   "source": "IRCC Express Entry Rounds",
-  "updated": "2026-12-17T12:27:50.709371"
+  "updated": "2026-12-17T21:35:07.222975"
 }
